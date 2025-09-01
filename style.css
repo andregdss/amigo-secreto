@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background-color: #89c8d8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+}
+
+/* Banner */
+.header-banner {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding-top: 40px;
+    padding-bottom: 20px;
+    background-color: #89c8d8;
+}
+
+.main-title {
+    font-family: "Merriweather", serif;
+    font-size: 48px;
+    font-weight: 900;
+    font-style: italic;
+    color: var(--color-white);
+}
+/* Fim Banner */
+
+/* Seção do Sorteador */
+.input-section {
+    background-color: #ceb8e4;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    align-items: center;
+    border: 1px solid #000;
+    border-radius: 64px 64px 0 0;
+}
+
+.section-title {
+    font-family: "Merriweather", serif;
+    font-size: 36px;
+    font-weight: 700;
+    margin: 10px 0;
+    text-align: center;
+}
+
+.input-wrapper {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+.input-name {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #000;
+    border-radius: 25px 0 0 25px;
+    font-size: 18px;
+    font-family: "Merriweather", serif;
+    box-shadow: 0 4px 8px #0000004d;
+}
+
+button {
+    padding: 15px 30px;
+    font-family: "Merriweather", serif;
+    font-size: 18px;
+    border: 2px solid #000;
+    border-radius: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+.button-add {
+    background-color: #C4C4C4;
+    border-radius: 0 25px 25px 0;
+}
+
+.button-add:hover {
+    background-color: #a1a1a1;
+    font-weight: 600;
+}
+
+
+ul {
+    list-style-type: none;
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+.name-list li::before {
+    content: "- ";
+}
+
+.name-list li {
+    text-transform: capitalize;
+    line-height: 1.8;
+}
+
+.result-list {
+    margin-top: 10px;
+    color: #fe652b;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.button-container {
+    width: 300px;
+    justify-content: center;
+}
+
+.button-draw {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 10px 40px;
+    color: white;
+    background-color: #fe652b;
+    font-size: 16px;
+}
+
+.button-draw img {
+    margin-right: 40px;
+}
+
+.button-draw:hover {
+    background-color: #e05725;
+    font-weight: 600;
+}
+
+.span-container {
+    display: none;
+    margin-top: 20px;
+}
+
+.span-item {
+    color: #575252;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: underline;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+.span-item:hover {
+    color: #444141;
+}
+
+/* Fim da Seção do Sorteador */

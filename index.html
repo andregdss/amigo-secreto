@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amigo Secreto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <main class="main-content">
+
+        <!-- Seção 1: Banner da Página (sem navegação) -->
+        <header class="header-banner">
+            <h1 class="main-title">Amigo Secreto</h1>
+            <img src="./assets/amigo-secreto.png" alt="Imagem do Amigo">
+        </header>
+        <!-- Fim da Seção 1 -->
+
+        <!-- Seção 2: Sorteador -->
+        <section class="input-section">
+            <h2 class="section-title">Digite o nome dos seus amigos!</h2>
+
+            <div class="input-wrapper">
+                <input type="text" id="input-amigo" class="input-name" placeholder="Digite um nome">
+                <button class="button-add" onclick="addAmigo()">Adicionar</button>
+            </div>
+
+            <ul id="listaAmigos" class="name-list" aria-labelledby="listaAmigos" role="list"></ul>
+            <ul id="resultado" class="result-list" aria-live="polite"></ul>
+
+            <div class="button-container">
+                <button class="button-draw" onclick="sortearAmigo()" aria-label="Sortear amigo secreto">
+                    <img src="./assets/icone-play.png" alt="Icone de Sorteio">
+                    Sortear Amigo
+                </button>
+            </div>
+
+            <div class="span-container" id="novoSorteio">
+                <span  class="span-item" onclick="novoSorteio()">Novo Sorteio</span>
+            </div>
+        </section>
+        <!-- Fim da Seção 2 -->
+
+    </main>
+    <script src="app.js" defer></script>
+</body>
+</html>
